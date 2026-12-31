@@ -21,7 +21,7 @@
 </p>
 </div>
 
-<div align = "center"
+<div align = "center">
 <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=heeseo033&utm_content=farm">
 <img
   src="https://render.gitanimals.org/farms/heeseo033"
